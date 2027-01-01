@@ -1,0 +1,1 @@
+{"name":"contactpolicy/reader","description":"ContactPolicy discovery client","license":"MIT","require":{"php":">=8.2","ext-dom":"*","ext-curl":"*"},"autoload":{"psr-4":{"ContactPolicy\\":""}}}
